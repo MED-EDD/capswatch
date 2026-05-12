@@ -1,0 +1,61 @@
+.main-container {
+    -fx-background-color: rgba(18, 18, 24, 0.92);
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+}
+
+.container-on {
+    -fx-border-color: rgba(255, 82, 82, 0.4);
+}
+
+.container-off {
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+}
+
+.status-label-on {
+    -fx-text-fill: #ff5252;
+    -fx-font-size: 8px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Monospace";
+}
+
+.status-label-off {
+    -fx-text-fill: #7a7a8e;
+    -fx-font-size: 8px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Monospace";
+}
+
+.keyboard-icon {
+    -fx-text-fill: #9e9eb8;
+}
+
+.dot-on {
+    -fx-text-fill: #ff5252;
+}
+
+.dot-off {
+    -fx-text-fill: #3a3a4e;
+}
+
+.close-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #5a5a6e;
+    -fx-font-size: 7px;
+    -fx-focus-traversable: false;
+    -fx-padding: 1 3 1 3;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.close-button:hover {
+    -fx-background-color: rgba(255, 82, 82, 0.2);
+    -fx-text-fill: #ff5252;
+}
+
+.close-button:pressed {
+    -fx-background-color: rgba(255, 82, 82, 0.35);
+    -fx-text-fill: #ff7070;
+}
